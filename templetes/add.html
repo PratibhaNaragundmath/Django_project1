@@ -1,0 +1,25 @@
+{% extends "home.html" %}
+{% block content %}
+    <h2>Add Student</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <label type="name">Name:</label>
+        <input type="text" name="name"><br><br>
+
+        <label type="age">Age:</label>
+        <input type="number" name="age"><br><br>
+
+        <label type="email">Email:</label>
+        <input type="email"  name="email"><br><br>
+
+        <label type="phone">Phone:</label>
+        <input type="text"  name="phone"><br><br>
+
+        <label type="phone">Edit:</label>
+
+        <button type="submit">Add Student</button>
+        
+        
+    </form>
+
+{% endblock  %}

@@ -1,0 +1,22 @@
+{% extends "home.html" %}
+{% block content %}
+    <h2>Update Student</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <label type="name">Name:</label>
+        <input type="text" name="name" value="{{std.name}}"><br><br>
+
+        <label type="age">Age:</label>
+        <input type="number" name="age" value="{{std.age}}"><br><br>
+
+        <label type="email">Email:</label>
+        <input type="email"  name="email" value="{{std.email}}"><br><br>
+
+        <label type="phone">Phone:</label>
+        <input type="text"  name="phone" value="{{std.phone}}"><br><br>
+
+        <button type="submit">Update Student</button>
+        
+    </form>
+
+{% endblock  %}
